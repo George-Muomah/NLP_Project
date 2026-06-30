@@ -1,0 +1,6 @@
+Model,Topic Number,Top Words
+LDA,1,"credit, report, debt, information, account, reporting, collection, accounts, letter, equifax"
+LDA,2,"mortgage, loan, home, bank, modification, property, wells, fargo, documents, foreclosure"
+LDA,3,"account, credit, card, bank, balance, did, closed, chase, inquiry, charge"
+LDA,4,"called, phone, did, money, received, account, number, check, bank, sent"
+LDA,5,"payment, loan, payments, late, loans, pay, paid, credit, balance, make"

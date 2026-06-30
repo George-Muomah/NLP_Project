@@ -1,0 +1,11 @@
+Model,Topic Number,Top Words
+LDA,1,"loan, payments, mortgage, payment, interest, home, loans, pay, modification, wells"
+LDA,2,"account, bank, card, called, call, money, phone, number, check, received"
+LDA,3,"credit, account, report, reporting, information, accounts, removed, never, reported, paid"
+LDA,4,"debt, information, credit, report, letter, collection, reporting, file, provide, sent"
+LDA,5,"payment, received, sent, letter, due, late, amount, paid, account, payments"
+NMF,1,"credit, report, information, reporting, equifax, accounts, removed, experian, remove, inquiries"
+NMF,2,"loan, mortgage, home, loans, modification, interest, payments, pay, student, navient"
+NMF,3,"debt, collection, letter, owe, collect, received, validation, agency, sent, phone"
+NMF,4,"account, bank, card, money, check, called, closed, chase, funds, number"
+NMF,5,"payment, late, payments, due, paid, balance, pay, monthly, interest, amount"

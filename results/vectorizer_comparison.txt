@@ -1,0 +1,17 @@
+
+Vectorization Comparison
+
+CountVectorizer:
+- Matrix shape: (9998, 1000)
+- Represents texts using raw word frequencies.
+- Useful for LDA topic modeling.
+
+TF-IDF:
+- Matrix shape: (9998, 1000)
+- Gives higher weight to more distinctive words.
+- Useful for NMF topic modeling.
+
+Brief Comparison:
+CountVectorizer is simple and counts how often words occur in the complaint texts.
+TF-IDF is more selective because it reduces the importance of very common words and
+highlights more meaningful complaint-related terms.
